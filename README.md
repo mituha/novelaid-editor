@@ -3,6 +3,10 @@
 WEB小説執筆支援のための拡張可能なデスクトップエディタです。Electron, React, TypeScript で構築されています。
 強力なAI支援と、Gitによる履歴管理を統合し、快適な執筆環境を提供します。
 
+※ Tauriを使用した再々実装バージョンを実際の執筆に使用するようになったので、こっち(`novelaid-editor`)はほぼ開発終了です。
+`noveliade`( https://github.com/mituha/novelaide )の方をチェックしてください。
+
+
 ## はじめに
 
 このプロジェクトは、作者が自身のWEB小説執筆のために開発しています。
